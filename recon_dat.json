@@ -1,0 +1,7 @@
+{
+  "version": "1.1.0",
+  "parameters": {
+    "coilCombination": "roemer",
+    "partialFourier": "after"
+  }
+}

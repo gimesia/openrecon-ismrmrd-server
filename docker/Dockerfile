@@ -98,7 +98,10 @@ RUN cd /opt/code && \
 
 # matplotlib is used by rgb.py and provides various visualization tools including colormaps
 # pydicom is used by dicom2mrd.py to parse DICOM data
-RUN pip3 install --no-cache-dir matplotlib==3.11.0 pydicom==3.0.2
+RUN pip3 install --no-cache-dir matplotlib==3.11.0 pydicom==3.0.2 scipy==1.16.0
+
+# pypulseq is used by recon_dat.py to read the Pulseq .seq file (trajectory, labels, slice positions)
+RUN pip3 install --no-cache-dir pypulseq==1.5.0.post2
 
 # Cleanup files not required after installation
 RUN apt-get clean && \
