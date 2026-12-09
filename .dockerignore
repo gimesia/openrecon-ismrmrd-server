@@ -1,0 +1,9 @@
+# Keep the image to what the server needs: no raw or mock data, git history, notebooks or build outputs.
+.git
+data/
+**/__pycache__
+*.ipynb
+openrecon/build/
+docs/
+doc/
+site/
