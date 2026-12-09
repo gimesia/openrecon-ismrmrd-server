@@ -1,0 +1,135 @@
+{
+  "general": {
+    "name": {
+      "en": "IQ-BRAIN DC3 MESE-dEPI recon"
+    },
+    "version": "0.1.0",
+    "vendor": "IQBRAIN",
+    "information": {
+      "en": "Online reconstruction of the MESE-dEPI sequence (PyPulseq multi-echo spin-echo diffusion EPI, joint T2 relaxometry and diffusion), developed by Aron Gimesi (IQ-BRAIN DC3) during his secondment at Siemens Healthineers, Belgium, at UZ Gent with Ghent University (GIfMI). Version 0.1: audits the raw MRD stream against the bundled .seq and returns a preview series. Name each protocol exactly like its .seq."
+    },
+    "id": "IQBRAINDC3MESEdEPI",
+    "regulatory_information": {
+      "device_trade_name": "IQ-BRAIN DC3 MESE-dEPI recon",
+      "production_identifier": "0.1.0",
+      "manufacturer_address": "Ghent, Belgium",
+      "made_in": "BE",
+      "manufacture_date": "2026/12/09",
+      "material_number": "IQBRAINDC3MESEdEPI_0.1.0",
+      "gtin": "N/A",
+      "udi": "N/A",
+      "safety_advices": "Research use only. Not for diagnostic use.",
+      "special_operating_instructions": "Choose the config matching the protocol (recon_1_Baseline to recon_4_PI); simplefft for product sequences.",
+      "additional_relevant_information": "Developed within the IQ-BRAIN MSCA Doctoral Network (Grant Agreement No. 101169519), secondment at Siemens Healthcare NV (host supervisor Thomas Janssens) with onsite support from Ghent University (Pim Pullens). Research prototype, not a Siemens Healthineers product."
+    }
+  },
+  "reconstruction": {
+    "transfer_protocol": {
+      "protocol": "ISMRMRD",
+      "version": "1.4.1"
+    },
+    "port": 9002,
+    "emitter": "raw",
+    "injector": "image",
+    "can_process_adjustment_data": false,
+    "can_use_gpu": false,
+    "min_count_required_gpus": 0,
+    "min_required_gpu_memory": 0,
+    "min_required_memory": 4096,
+    "min_count_required_cpu_cores": 2,
+    "content_qualification_type": "RESEARCH",
+    "require_readout_filter_off": true,
+    "channel_compression": {
+      "require_state": "off"
+    }
+  },
+  "parameters": [
+    {
+      "id": "config",
+      "type": "choice",
+      "label": {
+        "en": "config"
+      },
+      "values": [
+        {
+          "id": "recon_1_Baseline",
+          "name": {
+            "en": "1_Baseline"
+          }
+        },
+        {
+          "id": "recon_2_PF",
+          "name": {
+            "en": "2_PF / 5_PF_ICE"
+          }
+        },
+        {
+          "id": "recon_3_RS",
+          "name": {
+            "en": "3_RS / 6_RS_ICE"
+          }
+        },
+        {
+          "id": "recon_4_PI",
+          "name": {
+            "en": "4_PI / 7_PI_ICE"
+          }
+        },
+        {
+          "id": "simplefft",
+          "name": {
+            "en": "simplefft (product sequences)"
+          }
+        }
+      ],
+      "default": "simplefft",
+      "information": {
+        "en": "Server module that handles this protocol"
+      }
+    },
+    {
+      "id": "customconfig",
+      "type": "string",
+      "label": {
+        "en": "Custom config"
+      },
+      "default": "",
+      "information": {
+        "en": "Module name not listed above (overrides config)"
+      }
+    },
+    {
+      "id": "seqfile",
+      "type": "string",
+      "label": {
+        "en": "seq file"
+      },
+      "default": "",
+      "information": {
+        "en": "Bundled .seq stem to audit against, if the protocol is not named like the .seq"
+      }
+    },
+    {
+      "id": "saveStream",
+      "type": "boolean",
+      "label": {
+        "en": "Save raw stream"
+      },
+      "default": true,
+      "information": {
+        "en": "Save the received MRD stream next to the audit report"
+      }
+    },
+    {
+      "id": "sendPreview",
+      "type": "boolean",
+      "label": {
+        "en": "Send preview"
+      },
+      "default": true,
+      "information": {
+        "en": "Return the preview series (plain FFT, no ghost correction)"
+      }
+    }
+  ]
+}
