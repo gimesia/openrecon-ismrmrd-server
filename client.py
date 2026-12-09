@@ -23,7 +23,7 @@ defaults = {
     'port':               9002,
     'outfile':            None,
     'out_group':          str(datetime.datetime.now()),
-    'config':             'invertcontrast',
+    'config':             'simplefft',
     'config_local':       '',
     'ignore_json_config': False,
     'send_waveforms':     False,

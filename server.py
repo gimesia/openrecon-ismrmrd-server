@@ -12,8 +12,6 @@ import json
 import signal
 
 import simplefft
-import invertcontrast
-import analyzeflow
 
 class Server:
     """
@@ -118,12 +116,6 @@ class Server:
             if (config == "simplefft"):
                 logging.info("Starting simplefft processing based on config")
                 simplefft.process(connection, configAdditional, metadata)
-            elif (config == "invertcontrast"):
-                logging.info("Starting invertcontrast processing based on config")
-                invertcontrast.process(connection, configAdditional, metadata)
-            elif (config == "analyzeflow"):
-                logging.info("Starting analyzeflow processing based on config")
-                analyzeflow.process(connection, configAdditional, metadata)
             elif (config == "null"):
                 logging.info("No processing based on config")
                 try:

@@ -27,10 +27,10 @@
             "request": "launch",
             "program": "${workspaceFolder}/client.py",
             "args": [
-                "${workspaceFolder}/data/shepplogan_raw.mrd",
+                "${workspaceFolder}/data/pulseq_mock/mock_1_Baseline.mrd",
                 "-p", "9020",
-                "-c", "invertcontrast",
-                "-o", "${workspaceFolder}/data/shepplogan_recon.mrd"
+                "-c", "recon_1_Baseline",
+                "-o", "${workspaceFolder}/data/pulseq_mock/out_1_Baseline.mrd"
             ],
             "console": "integratedTerminal",
             "consoleTitle": "Client",
