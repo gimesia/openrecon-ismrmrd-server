@@ -42,6 +42,8 @@ Ny 96
 PartialFourierFactor 1 
 PhaseResolution 1 
 RadiofrequencyRasterTime 1e-06 
+ReadoutOversamplingFactor 1 
+SlicePositions 0 
 SliceThickness 0.002 
 SmallDelta 0 
 TBlock 0.27586 
@@ -3852,4 +3854,4 @@ num_samples 3
 # It can be reproduced/verified with md5sum if the file trimmed to the position right above [SIGNATURE]
 # The new line character preceding [SIGNATURE] BELONGS to the signature (and needs to be stripped away for recalculating/verification)
 Type md5
-Hash c38077d67b12d913e950cd18a5938672
+Hash 2205d5d00be1d2422248b37e3d032f9d

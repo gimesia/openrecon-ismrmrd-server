@@ -53,7 +53,6 @@ TotalReadoutTimeEPI2 0.0376
 TotalReadoutTimeEPI3 0.0376 
 b0Frequency 0 
 bValue 0 
-kSpaceCenterLine 48 
 
 # Format of blocks:
 # NUM DUR RF  GX  GY  GZ  ADC  EXT
@@ -3851,4 +3850,4 @@ num_samples 3
 # It can be reproduced/verified with md5sum if the file trimmed to the position right above [SIGNATURE]
 # The new line character preceding [SIGNATURE] BELONGS to the signature (and needs to be stripped away for recalculating/verification)
 Type md5
-Hash bc876ec7377502e3c9bd2966a95d420d
+Hash fdfb3071fc89a8b30a9f73f6c9069d7a
